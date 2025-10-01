@@ -1,0 +1,122 @@
+[
+  {
+    "scouter": "Jn",
+    "event": "2024wila",
+    "matchInfo": {
+      "level": "qm",
+      "number": 1,
+      "robotPosition": "b1",
+      "teamNumber": 8701,
+      "autoStartPosition": [7],
+      "leaveStartingLine": 1
+    },
+    "auto": {
+      "coral": [1, 1, 0, 0],
+      "scorePosition": [11],
+      "processor": 0,
+      "net": 0
+    },
+    "tele": {
+      "coral": [2, 0, 1, 0],
+      "processor": 0,
+      "net": 0
+    },
+    "performance": {
+      "coralPickupFrom": "s",
+      "scoredOpponentProcessor": 0,
+      "bargeTimer": 3.6,
+      "finalStatus": "bs",
+      "gotCoopRP": 0,
+      "algaeLeftInReef": 3,
+      "driverSkill": "a",
+      "defenseRating": "x",
+      "speedRating": 3,
+      "diedImmobil": 0,
+      "tippy": 0,
+      "droppedCoral": 0,
+      "droppedAlgae": 0,
+      "goodPartner": 0,
+      "comments": 1
+    }
+  },
+  {
+    "scouter": "PV",
+    "event": "2024wila",
+    "matchInfo": {
+      "level": "qm",
+      "number": 5,
+      "robotPosition": "r1",
+      "teamNumber": 8024,
+      "autoStartPosition": [10],
+      "leaveStartingLine": 0
+    },
+    "auto": {
+      "coral": [0, 1, 0, 1],
+      "scorePosition": [26],
+      "processor": 0,
+      "net": 0
+    },
+    "tele": {
+      "coral": [1, 0, 0, 1],
+      "processor": 0,
+      "net": 0
+    },
+    "performance": {
+      "coralPickupFrom": "f",
+      "scoredOpponentProcessor": 1,
+      "bargeTimer": 0,
+      "finalStatus": "x",
+      "gotCoopRP": 1,
+      "algaeLeftInReef": 1,
+      "driverSkill": "a",
+      "defenseRating": "x",
+      "speedRating": 3,
+      "diedImmobil": 0,
+      "tippy": 1,
+      "droppedCoral": 0,
+      "droppedAlgae": 0,
+      "goodPartner": 0,
+      "comments": "Dropped pieces"
+    }
+  },
+  {
+    "scouter": "MS",
+    "event": "2024wila",
+    "matchInfo": {
+      "level": "qm",
+      "number": 6,
+      "robotPosition": "r2",
+      "teamNumber": 8802,
+      "autoStartPosition": [37],
+      "leaveStartingLine": 1
+    },
+    "auto": {
+      "coral": [1, 0, 0, 0],
+      "scorePosition": [17, 25],
+      "processor": 1,
+      "net": 0
+    },
+    "tele": {
+      "coral": [6, 5, 0, 0],
+      "processor": 0,
+      "net": 0
+    },
+    "performance": {
+      "coralPickupFrom": "b",
+      "scoredOpponentProcessor": 0,
+      "bargeTimer": 0,
+      "finalStatus": "bd",
+      "gotCoopRP": 0,
+      "algaeLeftInReef": 0,
+      "driverSkill": "x",
+      "defenseRating": "x",
+      "speedRating": 4,
+      "diedImmobil": 0,
+      "tippy": 0,
+      "droppedCoral": 0,
+      "droppedAlgae": 0,
+      "goodPartner": 1,
+      "comments": "Tipped over"
+    }
+  }
+]
